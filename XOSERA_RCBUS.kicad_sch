@@ -6,9 +6,9 @@
 	(paper "A")
 	(title_block
 		(title "XOSERA_RCBUS")
-		(date "2025-04-03")
+		(date "2026-12-19")
 		(rev "V1A")
-		(company "© 2025 Rob Gowin. Licensed under CERN-OHL-S-2.0. ")
+		(company "© 2026 Rob Gowin. Licensed under CERN-OHL-S-2.0. ")
 		(comment 4 "A Xosera/Upduino host board for RCBUS (40-pin) and RC2014.")
 	)
 	(lib_symbols
@@ -18872,7 +18872,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "571-5-146268-1"
+		(property "PartNum00" "200-TSW10207TS"
 			(at 228.6 25.4 0)
 			(effects
 				(font
@@ -19133,7 +19133,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS08"
+		(property "Value" "74HCT08"
 			(at 79.3667 95.25 0)
 			(effects
 				(font
@@ -19168,7 +19168,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS08N"
+		(property "PartNum00" "595-SN74HCT08N"
 			(at 72.39 98.425 0)
 			(effects
 				(font
@@ -21550,7 +21550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "74F74"
 			(at 110.7791 18.415 0)
 			(effects
 				(font
@@ -21586,7 +21586,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS74ANE4"
+		(property "PartNum00" "595-SN74F74N"
 			(at 109.855 24.765 0)
 			(effects
 				(font
@@ -22113,7 +22113,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "511-1N5817"
+		(property "PartNum00" "621-1N5817"
 			(at 115.57 13.97 0)
 			(effects
 				(font
@@ -22321,7 +22321,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS08"
+		(property "Value" "74HCT08"
 			(at 79.3667 72.39 0)
 			(effects
 				(font
@@ -22356,7 +22356,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS08N"
+		(property "PartNum00" "595-SN74HCT08N"
 			(at 72.39 75.565 0)
 			(effects
 				(font
@@ -23427,7 +23427,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "74F74"
 			(at 138.7191 135.89 0)
 			(effects
 				(font
@@ -23463,7 +23463,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS74ANE4"
+		(property "PartNum00" "595-SN74F74N"
 			(at 136.525 143.51 0)
 			(effects
 				(font
@@ -24059,7 +24059,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS08"
+		(property "Value" "74HCT08"
 			(at 79.3667 83.82 0)
 			(effects
 				(font
@@ -24094,7 +24094,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS08N"
+		(property "PartNum00" "595-SN74HCT08N"
 			(at 72.39 86.995 0)
 			(effects
 				(font
@@ -24482,7 +24482,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "74F74"
 			(at 19.685 170.18 0)
 			(effects
 				(font
@@ -24518,7 +24518,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS74ANE4"
+		(property "PartNum00" "595-SN74F74N"
 			(at 19.685 179.07 0)
 			(effects
 				(font
@@ -24866,7 +24866,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS08"
+		(property "Value" "74HCT08"
 			(at 78.0967 125.095 0)
 			(effects
 				(font
@@ -24901,7 +24901,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS08N"
+		(property "PartNum00" "595-SN74HCT08N"
 			(at 70.485 127.635 0)
 			(effects
 				(font
@@ -26349,7 +26349,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS08"
+		(property "Value" "74HCT08"
 			(at 45.085 170.18 0)
 			(effects
 				(font
@@ -26385,7 +26385,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "595-SN74LS08N"
+		(property "PartNum00" "595-SN74HCT08N"
 			(at 45.085 179.07 0)
 			(effects
 				(font
@@ -27160,7 +27160,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNum00" "571-5-146268-1"
+		(property "PartNum00" "200-TSW10207TS"
 			(at 240.03 115.57 0)
 			(effects
 				(font
