@@ -19,7 +19,7 @@ interface.
   * [Jumpers](#jumpers)
   * [Bill of Materials](#bill-of-materials)
 * [Programming the FPGA](#progamming-the-fpga)
-* [Demo Software](#demo-software)
+* [Software](#software)
 * [Acknowledgements](#acknowledgements)
 
 ## Hardware Documentation
@@ -70,7 +70,7 @@ You will need an Upduino 3.1 FPGA development board. These boards are available 
 | Tindie        | https://www.tindie.com/products/tinyvision_ai/upduino-v31-low-cost-lattice-ice40-fpga-board | Selling paused until Jan 1 2027 |
 | LectronZ      | https://lectronz.com/products/upduino-v3-1-low-cost-lattice-ice40-fpga-board                | Preferred source if you are in the EU. |
 
-Typically, the Upduino 3.1 board is build with male headers, so the XOSERA_RCBUS requires female pin sockets. The ones I have specified in the BO below
+Typically, the Upduino 3.1 board is build with male headers, so the XOSERA_RCBUS requires female pin sockets. The ones I have specified in the BOM below
 are 26-pin ones, so will need trimming. However, they are fairly expensive when purchased from Mouser. So you are probably better of buying them from 
 Amazon, AliExpress or similar.
 
@@ -130,9 +130,11 @@ Then for any of the three platforms, at a command line prompt, use the `iceprog`
 
 *to be expanded*
 
-## Demo Software
+## Software
 
-John Scherer has created a nice Z180/Z80 Xosera demo program for this board. You can see the board in action in his Z180 system in this [video](https://www.youtube.com/watch?v=GYdGZvS4LFY). The code for the demo is [here](https://github.com/jrsphoto/XDEMO). For those that care, note that the demo code has been developed with LLM assistance.
+I have contributed a [RomWBW](https://github.com/wwarthen/RomWBW) console [driver](https://github.com/wwarthen/RomWBW/blob/master/Source/HBIOS/xosera.asm) for this board. You will need at least version 3.6 of RomWBW, though there are some bug fixes available in the current development version.
+
+John Scherer has created a nice Z180/Z80 Xosera demo program for this board. RomWBW is required. You can see the board in action in his Z180 system in this [video](https://www.youtube.com/watch?v=GYdGZvS4LFY). The code for the demo is [here](https://github.com/jrsphoto/XDEMO). For those that care, note that the demo code has been developed with LLM assistance.
 
 ## Acknowledgements
 
